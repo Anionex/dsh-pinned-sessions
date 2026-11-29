@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4 — 2026-11-29
+
+- Support DSH `0.2.2-rc.5` and `0.2.3-alpha.3`, including the shared React 19 runtime.
+- 支持 DSH `0.2.2-rc.5` 和 `0.2.3-alpha.3`，包括宿主共享的 React 19。
+
 ## 0.1.3 — 2026-10-18
 
 - Support DSH `0.2.1-rc.2` through explicit peer ranges and compatibility declarations.

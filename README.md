@@ -49,7 +49,7 @@ Refresh Web or restart Desktop. Open any native Session ellipsis menu and choose
 
 ### Requirements
 
-- DeepSeek Harness `>=0.1.0-rc.8 <0.2.0`
+- DeepSeek Harness `>=0.1.0-rc.8 <0.2.0`, `0.2.0-rc.2`, `0.2.1-rc.2`, `0.2.2-rc.5`, or `0.2.3-alpha.3`
 - Node.js `^22.19.0` or `>=24.0.0`
 - A `web` or `desktop` DSH profile
 

@@ -49,7 +49,7 @@ dsh plugin add @anionex/dsh-pinned-sessions --profile desktop
 
 ### 环境要求
 
-- DeepSeek Harness `>=0.1.0-rc.8 <0.2.0`
+- DeepSeek Harness `>=0.1.0-rc.8 <0.2.0`、`0.2.0-rc.2`、`0.2.1-rc.2`、`0.2.2-rc.5` 或 `0.2.3-alpha.3`
 - Node.js `^22.19.0` 或 `>=24.0.0`
 - `web` 或 `desktop` DSH profile
 
